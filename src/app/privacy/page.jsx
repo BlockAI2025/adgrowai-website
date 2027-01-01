@@ -10,7 +10,7 @@ export const metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" dates={['Effective date: April 9, 2026', 'Last updated: October 18, 2026']}>
+    <LegalPage title="Privacy Policy" dates={['Effective date: April 9, 2026', 'Last updated: January 1, 2027']}>
       <p>AdgrowAI Limited (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) operates the website <a href="https://www.adgrowai.com">www.adgrowai.com</a> and the platform at <a href="https://app.adgrowai.com">app.adgrowai.com</a>. This Privacy Policy describes how we collect, use, and protect your information when you use our services.</p>
 
       <h2>1. Information We Collect</h2>
@@ -87,7 +87,8 @@ export default function PrivacyPage() {
       <ul>
         <li><strong>AI Processing Providers:</strong> OpenAI processes the data described in section 1 to generate AI-powered recommendations, explanations and suggested answers. OpenAI acts as a data processor under their API Terms and does not use this data to train their models.</li>
         <li><strong>Keyword Data Provider:</strong> DataForSEO receives keywords, search terms and target locations to return search volumes, costs per click and search intent. It does not receive your name, email address or account details.</li>
-        <li><strong>Service Providers:</strong> Third-party services (cloud hosting, email delivery, analytics) that process data on our behalf under strict confidentiality agreements.</li>
+        <li><strong>Hosting and Storage Providers:</strong> Railway runs our server, which processes your data and keeps technical logs. MongoDB Atlas holds our database: your account (with your password only in hashed form), business profile, campaign data, recommendations and history. Amazon Web Services (AWS) holds your sign-in details (name, email address and password, through Amazon Cognito) and the images and videos you upload to Brand Hub (in Amazon S3). Section 10 says where.</li>
+        <li><strong>Other Service Providers:</strong> Third-party services (website hosting, email delivery, analytics) that process data on our behalf under strict confidentiality agreements.</li>
         <li><strong>Legal Requirements:</strong> When required by law, court order, or governmental regulation.</li>
         <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets, with notice to affected users.</li>
       </ul>
@@ -105,23 +106,30 @@ export default function PrivacyPage() {
       <h2>9. Data Retention</h2>
       <p>We retain your data as follows:</p>
       <ul>
-        <li><strong>Account data (name, email, business profile):</strong> Retained while your account exists. If you delete your account in the app, we deactivate it and delete your business profile straight away; the rest of your account data is deleted on request.</li>
-        <li><strong>Advertising platform data (Google Ads, Meta Ads metrics):</strong> Retained while your account exists. Disconnecting an advertising account stops further access to it; data already collected is deleted on request.</li>
-        <li><strong>Execution plans and optimization history:</strong> Retained while your account exists, to track results and improve recommendations; deleted on request.</li>
+        <li><strong>Account data (name, email, business profile):</strong> Retained while your account exists. If you delete your account in the app (Settings, then Delete account), we sign you out and close it straight away, and then delete your data as described under this list.</li>
+        <li><strong>Advertising platform data (Google Ads, Meta Ads metrics):</strong> Retained while your account exists. Disconnecting an advertising account stops further access to it; data already collected is deleted when you delete your account, or on request.</li>
+        <li><strong>Execution plans and optimization history:</strong> Retained while your account exists, to track results and improve recommendations; deleted when you delete your account, or on request.</li>
         <li><strong>Support communications:</strong> Retained for as long as we need them to help you; deleted on request.</li>
         <li><strong>Legal and compliance records:</strong> Retained as required by applicable law, typically up to 7 years.</li>
       </ul>
+      <p className={styles.spaced}><strong>When you delete your account in the app,</strong> we remove AdgrowAI&apos;s access to your Google Ads account and delete your sign-in details, business profile, campaign data, recommendations, execution plans, history and Brand Hub files. This normally takes a few minutes, and we email you when it is done. If something fails, we try again and finish within 30 days. Your campaigns in Google Ads are not deleted or paused. We keep a record that an account was deleted (an internal ID, dates and counts, without your name or email address). If another AdgrowAI user is connected to the same Google Ads account, the data about that ad account that they still use is kept.</p>
       <p className={styles.spaced}>You may request deletion of your data at any time using our <a href="/delete-data">data deletion form</a> or by emailing <a href="mailto:admin@adgrowai.com">admin@adgrowai.com</a>. We complete deletion requests within 30 days. Some data may be retained where required by law or for legitimate business purposes such as fraud prevention.</p>
 
       <h2>10. International Data Transfers</h2>
-      <p>AdgrowAI Limited is based in New Zealand. Our service providers may be located in the United States, European Union, and other jurisdictions. This means your personal data may be transferred to, stored in, and processed in countries outside your country of residence.</p>
+      <p>AdgrowAI Limited is based in New Zealand. Our service providers may be located in Australia, Singapore, the United States, the European Union, and other jurisdictions. This means your personal data may be transferred to, stored in, and processed in countries outside your country of residence.</p>
       <p className={styles.spaced}>When we transfer personal data internationally, we rely on appropriate safeguards, including:</p>
       <ul>
         <li>Standard Contractual Clauses approved by the European Commission for transfers from the EEA.</li>
         <li>Data processing agreements with all third-party providers.</li>
         <li>New Zealand&apos;s privacy laws, which provide protections comparable to GDPR principles.</li>
       </ul>
-      <p className={styles.spaced}>Our primary service providers include: OpenAI (United States), DataForSEO (Estonia), Railway (United States), Vercel (United States), MongoDB Atlas (United States), Resend (United States), Formspree (United States), Cloudflare (United States), Google (United States), and Meta (United States).</p>
+      <p className={styles.spaced}>Where your AdgrowAI data is kept:</p>
+      <ul>
+        <li><strong>Database</strong> (MongoDB Atlas): Sydney, Australia.</li>
+        <li><strong>Sign-in details and Brand Hub files</strong> (Amazon Web Services): Sydney, Australia.</li>
+        <li><strong>Our server</strong> (Railway): Singapore.</li>
+      </ul>
+      <p className={styles.spaced}>MongoDB, Amazon Web Services and Railway are companies based in the United States. Our other primary service providers include: OpenAI (United States), DataForSEO (Estonia), Vercel (United States), Resend (United States), Formspree (United States), Cloudflare (United States), Google (United States), and Meta (United States).</p>
 
       <h2>11. Your Rights</h2>
       <p>You have the right to:</p>
